@@ -1,8 +1,8 @@
 [
 	{
-		"name": "Mån 16:00-16:55 Streetjazz 10-13 år (1195 kr/12 tillfällen) – Kullagymnasiet",
+		"name": "Mån 16:00-16:55 Streetjazz 10-13 år (1250 kr/12 tillfällen) – Kullagymnasiet",
         "value": "Måndag 16:00-16:55 Streetjazz 10-13 år – Kullagymnasiet",
-		"shortName": "Streetjazz 10-13 år (1195 kr/12 tillfällen)",
+		"shortName": "Streetjazz 10-13 år (1250 kr/12 tillfällen)",
 		"schedule": [
 			{
 				"day": "Måndag",
@@ -42,9 +42,9 @@
 		"place": "Höganäs"
 	},
 	{
-		"name": "Mån 17:40-18:30 Streetjazz 8-9 år (1095 kr/12 tillfällen) – Kullagymnasiet",
+		"name": "Mån 17:40-18:30 Streetjazz 8-9 år (1195 kr/12 tillfällen) – Kullagymnasiet",
         "value": "Måndag 17:40-18:30 Streetjazz 8-9 år – Kullagymnasiet",
-		"shortName": "Streetjazz 8-9 år (1095 kr/12 tillfällen)",
+		"shortName": "Streetjazz 8-9 år (1195 kr/12 tillfällen)",
 		"schedule": [
 			{
 				"day": "Måndag",
