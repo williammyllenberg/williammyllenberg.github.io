@@ -1,8 +1,23 @@
 [
 	{
-		"name": "Mån 16:00-16:55 Streetjazz 10-13 år (1250 kr/12 tillfällen) – Kullagymnasiet",
-        "value": "Måndag 16:00-16:55 Streetjazz 10-13 år – Kullagymnasiet",
-		"shortName": "Streetjazz 10-13 år (1250 kr/12 tillfällen)",
+		"name": "Mån 16:00–16:45 Barndans 4–6 år, födda 2021–2022 (995 kr/12 tillfällen) – Kullagymnasiet",
+		"value": "Måndag 16:00–16:45 Barndans 4–6 år – Kullagymnasiet",
+		"shortName": "Barndans 4–6 år (födda 2021–2022)",
+		"schedule": [
+			{
+				"day": "Måndag",
+				"from": "16:00",
+				"to": "16:45",
+				"location": "Kullagymnasiet gymnastiksal"
+			}
+		],
+		"place": "Höganäs"
+	},
+	{
+		"name": "Mån 16:00–16:55 Jazz 11–13 år, födda 2014–2016 (1 250 kr/12 tillfällen) – Kullagymnasiet",
+		"value": "Måndag 16:00–16:55 Jazz 11–13 år – Kullagymnasiet",
+		"shortName": "Jazz för dansare 11–13 år (födda 2014–2016)",
+		"note": "Nyb/forts – rekommenderas för dansare födda 2016 som har dansat tidigare.",
 		"schedule": [
 			{
 				"day": "Måndag",
@@ -14,41 +29,29 @@
 		"place": "Höganäs"
 	},
 	{
-		"name": "Mån 16:00-16:40 Barndans 4-5 år (895 kr/12 tillfällen) – Kullagymnasiet",
-        "value": "Måndag 16:00-16:40 Barndans 4-5 år – Kullagymnasiet",
-		"shortName": "Barndans 4-5 år (895 kr/12 tillfällen)",
-		"schedule": [
-			{
-				"day": "Måndag",
-				"from": "16:00",
-				"to": "16:40",
-				"location": "Kullagymnasiet gymnastiksal"
-			}
-		],
-		"place": "Höganäs"
-	},
-	{
-		"name": "Mån 16:55-17:40 Barndans 6-7 år (995 kr/12 tillfällen) – Kullagymnasiet",
-        "value": "Måndag 16:55-17:40 Barndans 6-7 år – Kullagymnasiet",
-		"shortName": "Barndans 6-7 år (995 kr/12 tillfällen)",
+		"name": "Mån 16:55–17:45 Jazz 10–11 år, födda 2016–2017 (1 195 kr/12 tillfällen) – Kullagymnasiet",
+		"value": "Måndag 16:55–17:45 Jazz 10–11 år – Kullagymnasiet",
+		"shortName": "Jazz 10–11 år (födda 2016–2017)",
+		"note": "Nyb/forts – rekommenderas för dansare födda 2016 som är nybörjare.",
 		"schedule": [
 			{
 				"day": "Måndag",
 				"from": "16:55",
-				"to": "17:40",
+				"to": "17:45",
 				"location": "Kullagymnasiet spegelsal"
 			}
 		],
 		"place": "Höganäs"
 	},
 	{
-		"name": "Mån 17:40-18:30 Streetjazz 8-9 år (1195 kr/12 tillfällen) – Kullagymnasiet",
-        "value": "Måndag 17:40-18:30 Streetjazz 8-9 år – Kullagymnasiet",
-		"shortName": "Streetjazz 8-9 år (1195 kr/12 tillfällen)",
+		"name": "Mån 17:45–18:30 Jazz 8–9 år, födda 2018–2019 (995 kr/12 tillfällen) – Kullagymnasiet",
+		"value": "Måndag 17:45–18:30 Jazz 8–9 år – Kullagymnasiet",
+		"shortName": "Jazz 8–9 år (födda 2018–2019)",
+		"note": "Nyb/forts – rekommenderas för dansare födda första halvan av 2019.",
 		"schedule": [
 			{
 				"day": "Måndag",
-				"from": "17:40",
+				"from": "17:45",
 				"to": "18:30",
 				"location": "Kullagymnasiet spegelsal"
 			}
@@ -56,45 +59,33 @@
 		"place": "Höganäs"
 	},
 	{
-		"name": "Ons 16:00-16:45 Barndans 4-6 år (995 kr/12 tillfällen) – Arena Åstorp",
-        "value": "Onsdag 16:00-16:45 Barndans 4-6 år – Arena Åstorp",
-		"shortName": "Barndans 4-6 år (995 kr/12 tillfällen)",
+		"name": "Ons 16:20–17:35 Projektgrupp 10–13 år, födda 2014–2017 (1 395 kr/12 tillfällen) – Kullagymnasiet",
+		"value": "Onsdag 16:20–17:35 Projektgrupp 10–13 år – Kullagymnasiet",
+		"shortName": "Projektgrupp 10–13 år (födda 2014–2017)",
+		"note": "Fortsättare.",
 		"schedule": [
 			{
 				"day": "Onsdag",
-				"from": "16:00",
-				"to": "16:45",
-				"location": "Arena Åstorp C-hallen"
-			}
-		],
-		"place": "Åstorp"
-	},
-	{
-		"name": "Ons 16:45-17:35 Streetjazz 7-9 år (1095 kr/12 tillfällen) – Arena Åstorp",
-        "value": "Onsdag 16:45-17:35 Streetjazz 7-9 år – Arena Åstorp",
-		"shortName": "Streetjazz 7-9 år (1095 kr/12 tillfällen)",
-		"schedule": [
-			{
-				"day": "Onsdag",
-				"from": "16:45",
+				"from": "16:20",
 				"to": "17:35",
-				"location": "Arena Åstorp C-hallen"
+				"location": "Kullagymnasiet spegelsal"
 			}
 		],
-		"place": "Åstorp"
+		"place": "Höganäs"
 	},
 	{
-		"name": "Ons 17:35-18:30 Streetjazz 10-16 år (1195 kr/12 tillfällen) – Arena Åstorp",
-        "value": "Onsdag 17:35-18:30 Streetjazz 10-16 år – Arena Åstorp",
-		"shortName": "Streetjazz 10-16 år (1195 kr/12 tillfällen)",
+		"name": "Ons 17:35–18:20 Streetjazz 6–7 år, födda 2019–2021 (995 kr/12 tillfällen) – Kullagymnasiet",
+		"value": "Onsdag 17:35–18:20 Streetjazz 6–7 år – Kullagymnasiet",
+		"shortName": "Streetjazz 6–7 år (födda 2019–2021)",
+		"note": "Rekommenderas för dansare födda andra halvan av 2019.",
 		"schedule": [
 			{
 				"day": "Onsdag",
 				"from": "17:35",
-				"to": "18:30",
-				"location": "Arena Åstorp C-hallen"
+				"to": "18:20",
+				"location": "Kullagymnasiet spegelsal"
 			}
 		],
-		"place": "Åstorp"
+		"place": "Höganäs"
 	}
 ]

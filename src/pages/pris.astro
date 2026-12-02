@@ -1,0 +1,60 @@
+---
+import PageHeading from "../components/page-heading.astro";
+import Layout from "../layouts/main.astro";
+
+const fees = [
+  {
+    course: "Barndans, Streetjazz 6–7 år & Jazz 8–9 år",
+    duration: "45 minuter",
+    price: "995 kr",
+  },
+  { course: "Jazz 10–11 år", duration: "50 minuter", price: "1 195 kr" },
+  { course: "Jazz 11–13 år", duration: "55 minuter", price: "1 250 kr" },
+  { course: "Projektgrupp", duration: "75 minuter", price: "1 395 kr" },
+];
+---
+
+<Layout
+  title="Pris - Dansskola Höganäs & Åstorp"
+  metaDescription="Terminsavgifter för dansskola Moving Art i Höganäs & Åstorp"
+>
+  <section class="relative z-20 max-w-2xl mx-auto my-12 px-7 lg:px-0">
+    <PageHeading title="Pris" description="" />
+
+    <h2
+      class="text-2xl mb-4 font-semibold text-neutral-800 dark:text-neutral-200"
+    >
+      Terminsavgifter
+    </h2>
+    <ul
+      class="border-t border-dashed border-neutral-300 dark:border-neutral-600"
+    >
+      {
+        fees.map((fee) => (
+          <li class="flex flex-col gap-1 py-4 border-b border-dashed border-neutral-300 dark:border-neutral-600 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+            <span class="font-semibold text-neutral-900 dark:text-neutral-100">
+              {fee.course}
+            </span>
+            <span class="text-neutral-600 dark:text-neutral-400 whitespace-nowrap">
+              {fee.duration} · <strong class="text-neutral-900 dark:text-neutral-100">{fee.price}</strong>
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h2
+      class="text-2xl mt-10 mb-4 font-semibold text-neutral-800 dark:text-neutral-200"
+    >
+      Detta ingår i terminsavgiften
+    </h2>
+    <p class="text-neutral-700 dark:text-neutral-300">
+      Samtliga kurser omfattar 12 danstillfällen och ett uppvisningstillfälle
+      per termin.
+    </p>
+    <p class="mt-2 text-neutral-700 dark:text-neutral-300">
+      Projektgruppen omfattar ytterligare ett uppvisningstillfälle och ett
+      reptillfälle.
+    </p>
+  </section>
+</Layout>

@@ -1,6 +1,5 @@
 ---
 import experiences from "../collections/experiences.json";
-import AboutExperience from "../components/about-experience.astro";
 import PageHeading from "../components/page-heading.astro";
 import Layout from "../layouts/main.astro";
 ---
@@ -88,38 +87,22 @@ import Layout from "../layouts/main.astro";
     <h2
       class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200"
     >
-      Stipendier och projekt
+      Stipendier och utbildning
     </h2>
-    <div class="px-5 py-10">
+    <ul class="px-5 py-5 space-y-4">
       {
-        experiences.map((experience, loop) => {
-          const isLast = loop === experiences.length - 1;
-          return (
-            <>
-              {!isLast ? (
-                <div class="pb-10 border-l border-gray-200 dark:border-neutral-700">
-                  <AboutExperience
-                    dates={experience.dates}
-                    role={experience.role}
-                    company={experience.company}
-                    description={experience.description}
-                    logo={experience.logo}
-                  />
-                </div>
-              ) : (
-                <AboutExperience
-                  dates={experience.dates}
-                  role={experience.role}
-                  company={experience.company}
-                  description={experience.description}
-                  logo={experience.logo}
-                />
-              )}
-            </>
-          );
-        })
+        experiences.map((experience) => (
+          <li>
+            <p class="text-xs uppercase tracking-widest text-neutral-400 dark:text-neutral-500">
+              {experience.dates}
+            </p>
+            <h3 class="text-lg font-bold dark:text-neutral-100">
+              {experience.role}
+            </h3>
+          </li>
+        ))
       }
-    </div>
+    </ul>
     <h2
       class="mt-10 mb-2 text-2xl font-bold lg:mt-14 sm:mt-12 dark:text-neutral-200"
     >

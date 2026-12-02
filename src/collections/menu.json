@@ -8,15 +8,19 @@
 		"url": "/om-moving-art"
 	},
 	{
-		"name": "Kurser / Schema",
+		"name": "Schema",
 		"url": "/kurser"
 	},
 	{
-		"name": "Anmälan Åstorp",
-		"url": "/anmalan/astorp"
+		"name": "Dansstilar och nivåer",
+		"url": "/dansstilar"
 	},
 	{
-		"name": "Anmälan Höganäs",
+		"name": "Pris",
+		"url": "/pris"
+	},
+	{
+		"name": "Anmälan",
 		"url": "/anmalan/hoganas"
 	},
 	{

@@ -9,7 +9,8 @@ export default defineConfig({
   site: 'https://movingartdance.se',
   redirects: {
     '/anmälan/höganäs': '/anmalan/hoganas',
-    '/anmälan/åstorp': '/anmalan/astorp'
+    '/anmälan/åstorp': '/anmalan/hoganas',
+    '/anmalan/astorp': '/anmalan/hoganas'
   },
   integrations: [tailwind(), sitemap({
     filter: page => page !== 'https://movingartdance.se/anmald/'

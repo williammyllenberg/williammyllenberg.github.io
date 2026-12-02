@@ -19,6 +19,7 @@ const weekSchedule = courses.reduce(
         .filter((x) => x.day === day)
         .map((courseItem) => ({
           name: course.shortName,
+          note: course.note,
           time: `${courseItem.from} – ${courseItem.to}`,
           location: courseItem.location,
           color: locationMap[course.place].color,

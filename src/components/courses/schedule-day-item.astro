@@ -1,5 +1,5 @@
 ---
-const { time, name, location, color, textColor = "" } = Astro.props;
+const { time, name, note, location, color, textColor = "" } = Astro.props;
 ---
 
 
@@ -13,6 +13,7 @@ const { time, name, location, color, textColor = "" } = Astro.props;
     </th>
     <td class="px-6 py-4">
         {name}
+        {note && <span class="block mt-1 text-xs text-white/80">{note}</span>}
     </td>
     <td class="px-6 py-4">
         {location}
