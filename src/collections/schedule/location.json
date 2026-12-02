@@ -1,11 +1,5 @@
 {
     "Höganäs": {
         "color": "bg-sky-700"
-    },
-    "Åstorp": {
-        "color": "bg-purple-700"
-    },
-    "Viken": {
-        "color": "bg-neutral-400"
     }
 }
